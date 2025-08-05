@@ -1,3 +1,5 @@
+import * as crypto from "node:crypto";
+
 export function formatSize(bytes: number): string {
     if (bytes === 0) return '0 Bytes';
 
@@ -7,3 +9,7 @@ export function formatSize(bytes: number): string {
 
     return `${size.toFixed(2)} ${units[index]}`;
 }
+
+
+
+export const generateUUID = () => crypto.randomUUID()
